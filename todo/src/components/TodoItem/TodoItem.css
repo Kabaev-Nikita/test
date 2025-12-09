@@ -1,0 +1,38 @@
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #303030;
+  border-radius: 4px;
+  border: 1px solid #3b3b3b;
+}
+
+.todo-checkbox {
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.todo-title {
+  flex: 1;
+  text-decoration: none;
+  color: #b6b6b6;
+}
+
+.todo-title.completed {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+.todo-delete-button {
+  padding: 6px 12px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.todo-delete-button:disabled {
+  cursor: not-allowed;
+}
